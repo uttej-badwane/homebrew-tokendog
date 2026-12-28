@@ -8,25 +8,25 @@ cask "tokendog" do
     end
   end
 
-  version "0.20.0"
+  version "0.20.1"
 
   on_macos do
     on_arm do
-      sha256 "a4dabcbe9c5abee746c0b45cf320875e51f247bd93055e10b187fb85bc7eb3ac"
+      sha256 "79791757ac4ec80238782c020eb90b21aafad8ad5bd2b25c1cf6c902b06646d1"
       url "https://github.com/uttej-badwane/TokenDog/releases/download/v#{version}/TokenDog_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "89548b68fb83f6b0cee7ce9b495662143e2a64e8abd657254feadfd402f6f11b"
+      sha256 "15c6fd1fa6161916dca966742bec0786d9d130c86129df0c8066233e08a51370"
       url "https://github.com/uttej-badwane/TokenDog/releases/download/v#{version}/TokenDog_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "584f990044b126af92560ab83d38311c0019c0273c7cb7af667f4d08d569f5d9"
+      sha256 "0d4c09629ddcbda4f1984d0de53303079dd8058887ef1cce05a15b2699d88e83"
       url "https://github.com/uttej-badwane/TokenDog/releases/download/v#{version}/TokenDog_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d4d981a39b128b45a3380021273eaf037c07c418aabddca0d41c3a44cb18e4cb"
+      sha256 "4f9dbefd7d6331752fb467acb8ef05f6c023316b31ff13857d0561cc122d6069"
       url "https://github.com/uttej-badwane/TokenDog/releases/download/v#{version}/TokenDog_linux_amd64.tar.gz"
     end
   end
@@ -43,9 +43,9 @@ cask "tokendog" do
 
   generate_completions_from_executable "td", "completion"
 
-  # No zap stanza required
+  zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     ████████╗ ██████╗ ██╗  ██╗███████╗███╗   ██╗██████╗  ██████╗  ██████╗
     ╚══██╔══╝██╔═══██╗██║ ██╔╝██╔════╝████╗  ██║██╔══██╗██╔═══██╗██╔════╝
        ██║   ██║   ██║█████╔╝ █████╗  ██╔██╗ ██║██║  ██║██║   ██║██║  ███╗
